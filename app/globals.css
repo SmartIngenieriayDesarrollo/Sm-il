@@ -1,0 +1,135 @@
+@import "tailwindcss";
+
+@theme {
+  --color-sky-50: #f0fafe;
+  --color-sky-100: #dff3fb;
+  --color-sky-200: #b8e4f3;
+  --color-sky-300: #7ccfe8;
+  --color-sky-400: #45c1e4;
+  --color-sky-500: #2db5dd;
+  --color-sky-600: #1f95c0;
+  --color-blue-300: #6ba3d8;
+  --color-blue-400: #4b85bf;
+  --color-blue-500: #2f6aa3;
+  --color-blue-600: #235687;
+  --color-blue-700: #1f4d7a;
+  --color-blue-800: #163d62;
+  --color-blue-900: #0d2d4d;
+  --color-ink-900: #0d2d4d;
+  --color-ink-700: #1f4d7a;
+  --color-ink-600: rgba(13, 45, 77, 0.72);
+  --color-ink-500: rgba(13, 45, 77, 0.55);
+  --color-ink-400: rgba(13, 45, 77, 0.42);
+  --color-ink-300: rgba(13, 45, 77, 0.22);
+  --color-brand: #1f4d7a;
+  --color-brand-cloud: #45c1e4;
+  --color-brand-deep: #0d2d4d;
+}
+
+:root {
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100%;
+  background: #f7fbfd;
+  color: var(--color-ink-900);
+  font-family: var(--font-sans), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+::selection {
+  background: rgba(69, 193, 228, 0.32);
+  color: var(--color-ink-900);
+}
+
+@layer utilities {
+  .font-display {
+    font-family: var(--font-display), ui-sans-serif, system-ui, sans-serif;
+  }
+
+  .bg-grad-brand {
+    background: linear-gradient(135deg, #45c1e4 0%, #1f4d7a 100%);
+  }
+
+  .text-grad-brand {
+    background: linear-gradient(120deg, #0d2d4d, #2db5dd);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .mail-scrollbar {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(31, 77, 122, 0.24) transparent;
+  }
+
+  .mail-scrollbar::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+
+  .mail-scrollbar::-webkit-scrollbar-thumb {
+    background: rgba(31, 77, 122, 0.2);
+    border: 3px solid transparent;
+    border-radius: 999px;
+    background-clip: content-box;
+  }
+
+  .focus-ring {
+    outline: 2px solid transparent;
+    outline-offset: 2px;
+  }
+
+  .focus-ring:focus-visible {
+    box-shadow: 0 0 0 3px rgba(69, 193, 228, 0.36);
+  }
+}
+
+.mail-message-html {
+  color: #173b5f;
+  font-size: 14px;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+.mail-message-html a {
+  color: #1f95c0;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.mail-message-html blockquote {
+  border-left: 3px solid rgba(45, 181, 221, 0.45);
+  color: rgba(13, 45, 77, 0.68);
+  margin: 16px 0;
+  padding-left: 14px;
+}
+
+.mail-message-html table {
+  border-collapse: collapse;
+  max-width: 100%;
+}
+
+.mail-message-html img {
+  height: auto;
+  max-width: 100%;
+}
